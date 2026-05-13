@@ -66,6 +66,15 @@ export default function Hero() {
       {/* Bottom vignette */}
       <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-[1] h-1/3 bg-gradient-to-t from-[#0a0a0a] to-transparent" />
 
+      {/* Radial halo behind the headline — lifts contrast without hiding the sphere */}
+      <div
+        className="pointer-events-none absolute inset-0 z-[2]"
+        style={{
+          background:
+            "radial-gradient(ellipse 55% 40% at 50% 35%, rgba(10,10,10,0.4) 0%, transparent 100%)",
+        }}
+      />
+
       {/* Content */}
       <div className="relative z-10 flex w-full max-w-5xl flex-1 flex-col items-center justify-between px-6 py-20 text-center">
         {/* Upper block */}

@@ -20,15 +20,15 @@ function DistortedSphere() {
   });
 
   return (
-    <mesh ref={meshRef} castShadow position={[0, -0.5, 0]}>
-      <sphereGeometry args={[1.12, 128, 128]} />
+    <mesh ref={meshRef} castShadow position={[0, 0.2, 0]}>
+      <sphereGeometry args={[0.9, 128, 128]} />
       <MeshDistortMaterial
         color="#ff5e3a"
         emissive="#ff5e3a"
         emissiveIntensity={0.15}
         roughness={0.4}
         metalness={0.2}
-        distort={0.25}
+        distort={0.15}
         speed={2.2}
         envMapIntensity={0.8}
       />
